@@ -1,0 +1,505 @@
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+
+        /* Hero Section Styling */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* Navbar Customization */
+        .navbar {
+            background-color: black !important;
+            padding: 15px 0;
+        }
+        .navbar-brand img {
+            height: 40px;
+        }
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 10px;
+        }
+        .btn-strategy {
+            background-color: #d63031;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            font-weight: bold;
+            border-radius: 5px;
+            text-transform: uppercase;
+        }
+        .btn-strategy:hover {
+            background-color: #ff7675;
+            color: white;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+        .text-red {
+            color: #ff4d4d;
+        }
+        .sub-text {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 20px auto;
+            opacity: 0.9;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .sub-text { font-size: 1rem; }
+        }
+    .about-section {
+        background-color: #fcfcfc;
+        overflow: hidden; /* Mobile par floating cards ko control karne ke liye */
+    }
+
+    /* Main Card Styling */
+    .stats-card-main {
+        max-width: 400px;
+        margin: 0 auto;
+        transform: rotate(-3deg); /* Slight tilt for the look */
+        border: 1px solid #eee;
+        z-index: 1;
+    }
+
+    /* Floating Black Card */
+    .stats-card-sub {
+        bottom: -20px;
+        right: 10%;
+        min-width: 220px;
+        z-index: 2;
+        transform: rotate(2deg);
+        border-bottom: 4px solid #d63031; /* Red accent bottom */
+    }
+
+    .ls-2 {
+        letter-spacing: 2px;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 991px) {
+        .stats-card-main {
+            transform: rotate(0deg);
+            margin-bottom: 50px;
+        }
+        .stats-card-sub {
+            right: 50%;
+            transform: translateX(50%);
+            bottom: 20px;
+        }
+        .display-5 {
+            font-size: 2.5rem;
+        }
+    }
+
+    
+    .services-section {
+        background-color: #0a0a0a; /* Dark background */
+    }
+
+    .service-card {
+        background-color: #111111;
+        border: 1px solid #222;
+        border-radius: 20px;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Mouse Hover Effect */
+    .service-card:hover {
+        transform: translateY(-10px); /* Halka sa upar move hona */
+        border-color: #d63031; /* Red border on hover */
+        box-shadow: 0 10px 30px rgba(214, 48, 49, 0.2);
+    }
+
+    /* Featured/Middle Card default effect */
+    .featured-card {
+        border-color: rgba(214, 48, 49, 0.4);
+    }
+
+    .outcome-text {
+        font-size: 0.75rem;
+        letter-spacing: 1.5px;
+    }
+
+    .ls-2 {
+        letter-spacing: 2px;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        .display-5 {
+            font-size: 2rem;
+        }
+    }
+    
+
+
+/* Process Section Styling */
+.process-wrapper {
+    position: relative;
+    padding: 40px 0;
+}
+
+.process-item {
+    position: relative;
+    text-align: center;
+}
+
+
+.process-step {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.step-number {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #e63946;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.step-icon {
+    width: 70px;
+    height: 70px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin: 0 auto;
+    transition: 0.4s;
+}
+
+/* Active and Final Step Effects */
+.active-step .step-icon {
+    border-color: #e63946;
+    background: rgba(230, 57, 70, 0.1);
+}
+
+.final-step .step-icon {
+    background: #e63946;
+    color: white;
+}
+
+.shadow-glow-red {
+    box-shadow: 0 0 20px rgba(230, 57, 70, 0.5);
+}
+
+.process-item:hover .step-icon {
+    transform: scale(1.1) rotate(5deg);
+    border-color: #e63946;
+}
+.text-gradient-red {
+    background: linear-gradient(90deg, #e63946, #ff4d4d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Custom Styles for Hero with Form */
+.hero-custom-section {
+    background-color: #000; /* Pure Black Background */
+    padding: 100px 0;
+    min-height: 90vh;
+}
+
+.fw-800 { font-weight: 800; }
+.text-red { color: #dc3545; }
+
+.feature-icon-bg {
+    background: #fff;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+
+/* Form Styling */
+.form-container {
+    background-color: #111; /* Slightly lighter black */
+    border-radius: 20px;
+    color: white;
+}
+
+.custom-input {
+    background-color: #fff !important;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+.btn-red-submit {
+    background-color: #c41e3a;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-red-submit:hover {
+    background-color: #a01830;
+    color: white;
+}
+
+/* Navbar adjust for Dark Mode */
+.navbar {
+    background-color: #000 !important;
+}
+.btn-strategy {
+    background-color: #c41e3a;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* FAQ Custom Styling */
+.custom-faq .accordion-item {
+    border: none;
+    border-radius: 12px !important;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); /* Soft shadow */
+    transition: 0.3s;
+}
+
+.custom-faq .accordion-item:hover {
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.custom-faq .accordion-button {
+    padding: 20px;
+    background-color: #ffffff;
+    color: #232323;
+    border: none;
+}
+
+.custom-faq .accordion-button:not(.collapsed) {
+    background-color: #fff;
+    color: #921d1d; /* Red color when open */
+    box-shadow: none;
+}
+
+.custom-faq .accordion-button:focus {
+    box-shadow: none;
+    border: none;
+}
+
+/* Arrow color change */
+.custom-faq .accordion-button::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.custom-faq .accordion-button:not(.collapsed)::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23921d1d'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.custom-faq .accordion-body {
+    padding-top: 0;
+    line-height: 1.6;
+}
+
+/* CTA Section Custom Styling */
+.text-gradient-red-glow {
+    background: linear-gradient(to right, #ff4d4d, #921d1d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 10px 30px rgba(146, 29, 29, 0.3);
+}
+
+.cta-box {
+    padding: 60px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-button {
+    background-color: #921d1d !important;
+    border: none;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.glow-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(146, 29, 29, 0.6);
+}
+
+/* Background pulse animation for the red glow */
+@keyframes pulseGlow {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+
+.cta-box::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(146, 29, 29, 0.05) 0%, transparent 50%);
+    animation: pulseGlow 5s infinite;
+    z-index: -1;
+}
+
+  /* CSS Isi Section Mein Hai Taaki Koi Load Problem Na Ho */
+    .creative-footer {
+        background-color: #000000 !important; /* Force Black Background */
+        padding: 80px 0 30px;
+        color: #ffffff !important;
+        border-top: 1px solid #222;
+        font-family: 'Inter', sans-serif;
+        position: relative;
+        z-index: 10;
+    }
+
+    .footer-top-cta {
+        border-bottom: 1px solid #333;
+        padding-bottom: 40px;
+        margin-bottom: 40px;
+    }
+
+    .btn-footer-neon {
+        color: #fff !important;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.2rem;
+        padding: 12px 30px;
+        border: 2px solid #921d1d;
+        border-radius: 50px;
+        transition: all 0.4s ease;
+        display: inline-block;
+    }
+
+    .btn-footer-neon:hover {
+        background: #921d1d;
+        box-shadow: 0 0 20px rgba(146, 29, 29, 0.6);
+        color: white !important;
+    }
+
+    .creative-links {
+        list-style: none;
+        padding: 0;
+    }
+
+    .creative-links li {
+        margin-bottom: 12px;
+    }
+
+    .creative-links a {
+        color: #ffffff !important;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: 0.3s;
+    }
+
+    .creative-links a:hover {
+        color: #921d1d !important;
+        padding-left: 8px;
+    }
+      .social-box {
+        width: 45px;
+        height: 45px;
+        border: 1px solid #333;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff !important;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 10px;
+        transition: 0.3s;
+        margin-right: 10px;
+    }
+
+    .social-box:hover {
+        border-color: #921d1d;
+        background-color: rgba(146, 29, 29, 0.1);
+        color: #921d1d !important;
+        transform: translateY(-5px);
+    }
+
+    .footer-bottom {
+        border-top: 1px solid #222;
+        padding-top: 30px;
+        margin-top: 50px;
+    }
+    .text-muted {
+        color: #ffffff !important;
+    }
+
+    .text-muted-custom {
+        color: #ffffff !important;
+    }
+
+    .text-muted {
+    color: #000000 !important;
+}
+
+/* Change color to red on hover */
+.navbar-nav .nav-link:hover {
+    color: #ff0000 !important; /* Aapka pasandida red color */
+    transition: 0.3s; /* Smooth transition ke liye */
+}
+
+/* Optional: Button hover effect */
+.btn-strategy:hover {
+    background-color: darkred !important;
+    border-color: darkred !important;
+    color: white !important;
+}
+.navbar-brand img {
+    height: 58px;
+}
+.focus-digital {
+    font-weight: bold;
+    background: linear-gradient(90deg, #fff, #ff0000, #fff); /* Red aur White ka mix */
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 3s linear infinite;
+    display: inline-block;
+}
+
+@keyframes shine {
+    to {
+        background-position: 200% center;
+    }
+}
+
+    
+    
